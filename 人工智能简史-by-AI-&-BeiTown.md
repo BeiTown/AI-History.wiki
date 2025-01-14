@@ -12,7 +12,7 @@
     *   英国数学家乔治·布尔（George Boole, 1815-1864）提出了布尔代数（Boolean Algebra），将逻辑推理与代数运算结合起来，对后来的计算机逻辑电路设计和人工智能推理系统具有深远影响。
     *   查尔斯·巴贝奇（Charles Babbage, 1791-1871）的“分析机”虽然未能真正建成，但其设计理念中包含的程序可存储性、顺序执行和数据处理思想，成为现代通用计算机的先驱。
 
-[### 1.2 图灵与现代计算机理论的建构（20世纪上半叶）](https://github.com/BeiTown/AI-History/wiki/1.2-%E5%9B%BE%E7%81%B5%E4%B8%8E%E7%8E%B0%E4%BB%A3%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%90%86%E8%AE%BA%E7%9A%84%E5%BB%BA%E6%9E%84%EF%BC%8820%E4%B8%96%E7%BA%AA%E4%B8%8A%E5%8D%8A%E5%8F%B6%EF%BC%89)
+### [1.2 图灵与现代计算机理论的建构（20世纪上半叶）](https://github.com/BeiTown/AI-History/wiki/1.2-%E5%9B%BE%E7%81%B5%E4%B8%8E%E7%8E%B0%E4%BB%A3%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%90%86%E8%AE%BA%E7%9A%84%E5%BB%BA%E6%9E%84%EF%BC%8820%E4%B8%96%E7%BA%AA%E4%B8%8A%E5%8D%8A%E5%8F%B6%EF%BC%89)
 *   **1936年：艾伦·图灵提出“图灵机”概念**
 
     *   艾伦·图灵（Alan Mathison Turing, 1912-1954）在论文《论可计算数及其在判定问题上的应用》（On Computable Numbers, with an Application to the Entscheidungsproblem）中提出了图灵机（Turing Machine）的模型，为算法和可计算性问题提供了形式化框架。
