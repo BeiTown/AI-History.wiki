@@ -30,8 +30,7 @@
 
 ## 第二部分：人工智能的正式诞生与早期探索（1950-1970年代）
 
-### 2.1 达特茅斯会议与“人工智能”术语的诞生（1956年）
-
+### [2.1 达特茅斯会议与“人工智能”术语的诞生（1956年）](https://github.com/BeiTown/AI-History/wiki/2.1-%E8%BE%BE%E7%89%B9%E8%8C%85%E6%96%AF%E4%BC%9A%E8%AE%AE%E4%B8%8E%E2%80%9C%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E2%80%9D%E6%9C%AF%E8%AF%AD%E7%9A%84%E8%AF%9E%E7%94%9F%EF%BC%881956%E5%B9%B4%EF%BC%89)
 *   **1956年：达特茅斯会议（Dartmouth Conference）**
 
     *   会议由约翰·麦卡锡（John McCarthy, 1927-2011）、马文·闵斯基（Marvin Minsky, 1927-2016）、克劳德·香农（Claude E. Shannon, 1916-2001）和纳撒尼尔·罗切斯特（Nathaniel Rochester）等人组织于达特茅斯学院。
